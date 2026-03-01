@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Profesora 3D</title>
+  <link rel="stylesheet" href="list profesor.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Panel de Profesora</h1>
+
+    <section id="loginPanel" class="panel">
+      <h2>Acceso Profesora</h2>
+      <div class="linea-login">
+        <input id="loginUsuario" type="text" placeholder="Usuario" />
+        <input id="loginClave" type="password" placeholder="Clave" />
+        <button id="loginBtn" type="button">Entrar</button>
+        <button id="logoutBtn" type="button" class="btn-mid">Salir</button>
+      </div>
+      <p id="loginAviso" class="aviso"></p>
+    </section>
+
+    <div id="panelProfesor" class="oculto">
+    <section class="panel">
+      <h2>Configuracion</h2>
+      <div class="grid-meta">
+        <label>Escuela<input id="escuelaInput" type="text" /></label>
+        <label>Docente<input id="docenteInput" type="text" /></label>
+        <label>Grupo<input id="grupoInput" type="text" /></label>
+        <label>Seleccionar grupo
+          <select id="grupoSelect"></select>
+        </label>
+        <label>Nuevo grupo
+          <input id="nuevoGrupoInput" type="text" placeholder="Ejemplo: 3E" />
+        </label>
+        <button id="crearGrupoBtn" type="button">Crear grupo</button>
+        <label>Inicio QR<input id="inicioInput" type="time" /></label>
+        <label>Fin QR<input id="finInput" type="time" /></label>
+        <button id="guardarConfigBtn" type="button">Guardar configuracion</button>
+      </div>
+      <p id="profAviso" class="aviso"></p>
+    </section>
+
+    <section class="panel agregar">
+      <h2>Agregar Alumno</h2>
+      <div class="linea">
+        <input id="alumnoInput" type="text" placeholder="Nombre completo" />
+        <button id="agregarAlumnoBtn" type="button">Agregar</button>
+      </div>
+    </section>
+
+    <section class="panel resumen">
+      <button id="btnFiltroTotal" type="button" class="btn-resumen activo">
+        Total: <strong id="profTotal">0</strong>
+      </button>
+      <button id="btnFiltroPresentes" type="button" class="btn-resumen">
+        Presentes: <strong id="profPresentes">0</strong>
+      </button>
+      <button id="btnFiltroFaltas" type="button" class="btn-resumen">
+        Faltas: <strong id="profFaltas">0</strong>
+      </button>
+      <button id="btnFiltroJustificados" type="button" class="btn-resumen">
+        Justificados: <strong id="profJustificados">0</strong>
+      </button>
+    </section>
+
+    <section class="panel">
+      <h2>Buscar Alumno</h2>
+      <input id="buscarAlumnoInput" type="text" placeholder="Buscar por nombre, codigo o id" />
+    </section>
+
+    <ul id="profLista" aria-label="Lista editable de alumnos"></ul>
+    
+    <section class="panel">
+      <h2>Historial Diario</h2>
+      <div class="linea">
+        <input id="historialFechaInput" type="date" />
+        <button id="verHistorialBtn" type="button">Ver historial</button>
+        <button id="exportCsvBtn" type="button" class="btn-mid">Exportar Excel (CSV)</button>
+        <button id="exportPdfBtn" type="button" class="btn-mid">Exportar PDF</button>
+      </div>
+      <div class="tabla-wrap">
+        <table id="historialTabla">
+          <thead>
+            <tr>
+              <th>Alumno</th>
+              <th>Codigo</th>
+              <th>Estado</th>
+              <th>Justificacion</th>
+              <th>Registro</th>
+            </tr>
+          </thead>
+          <tbody id="historialBody"></tbody>
+        </table>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <script src="pag lista.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Registro de Asistencia</title>
+  <link rel="stylesheet" href="pag-lista.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Mi Registro de Asistencia</h1>
+
+    <section class="panel datos">
+      <p><strong>Escuela:</strong> <span id="escuela"></span></p>
+      <p><strong>Docente:</strong> <span id="docente"></span></p>
+      <p><strong>Grupo:</strong> <span id="grupo"></span></p>
+      <p><strong>Horario QR:</strong> <span id="horarioQr"></span></p>
+      <p><strong>Fecha:</strong> <span id="fecha"></span></p>
+    </section>
+
+    <section class="panel resumen" aria-live="polite">
+      <p>Mis presencias: <strong id="misPresencias">0</strong></p>
+      <p>Mis faltas: <strong id="misFaltas">0</strong></p>
+      <p>Mis justificados: <strong id="misJustificados">0</strong></p>
+    </section>
+
+    <p id="avisoRegistro" class="aviso"></p>
+
+    <section id="alumnoPanel" class="panel alumno-panel">
+      <div class="info">
+        <span id="alumnoNombre" class="nombre"></span>
+        <span id="alumnoCodigo" class="codigo"></span>
+        <span id="alumnoEstado" class="estado ausente">Sin estado</span>
+        <span id="alumnoFalta" class="codigo"></span>
+        <span id="alumnoJustificacion" class="justificacion"></span>
+        <span id="alumnoRegistro" class="registro"></span>
+      </div>
+      <div class="acciones">
+        <img id="alumnoQr" class="qr-img" alt="QR de mi asistencia" />
+        <a id="alumnoLink" class="enlace" href="#" target="_blank" rel="noopener">Mi link de asistencia</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="pag-lista.js"></script>
+</body>
+</html>
+
